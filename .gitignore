@@ -1,0 +1,31 @@
+# Dados brutos (nunca versionar)
+data/raw/*
+!data/raw/.gitkeep
+
+# Dados processados
+data/processed/*
+!data/processed/.gitkeep
+
+# Ambiente virtual
+venv/
+env/
+.env
+
+# Arquivos Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Power BI
+*.pbix
+
+# Streamlit
+.streamlit/
+
+# Sistema
+.DS_Store
+Thumbs.db
